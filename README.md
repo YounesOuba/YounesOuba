@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Younes Ouba, Full-Stack Web Developer, animated banner" width="100%"/>
+<img src="banner.svg" alt="Younes Ouba, Full-Stack Web Developer, animated banner" width="100%"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-younesouba.spotyflex.com-C6FF3D?style=for-the-badge&logo=googlechrome&logoColor=black)](https://younesouba.spotyflex.com)
 [![CV](https://img.shields.io/badge/Download-CV_(EN)-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://younesouba.spotyflex.com/assets/cv-2026-12/younes-ouba-cv-en.pdf)

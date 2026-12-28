@@ -1,43 +1,139 @@
-# 💫 About Me:
-Hi, I'm **Younes** 👋  
-🔭 Currently working on several projects while pursuing my studies.  
-🌱 Learning **React**, **Next.js**, and **Laravel** to build amazing web applications.  
-👯 Open to collaborations and love helping others in the tech community.  
-🤝 Looking for opportunities to grow and contribute to innovative projects.  
-💬 Feel free to reach out about anything tech-related — or let’s connect on [Instagram](https://instagram.com/younes__ouba) | [LinkedIn](https://www.linkedin.com/in/younes-ouba-4560292a9/).   
+<div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=34&duration=3000&pause=800&color=C6FF3D&center=true&vCenter=true&width=900&lines=Younes+Ouba;Full-Stack+Web+Developer;React+%C2%B7+TypeScript+%C2%B7+Node.js+%C2%B7+Laravel;Clean+backend.+Lively+interfaces." alt="Typing animation: Younes Ouba, Full-Stack Web Developer" />
 
-## 🌐 Socials
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://www.facebook.com/y.unsse.uba/)
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/younes__ouba)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/younes-ouba-4560292a9/)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:oubayounesouba@gmail.com)
+**Full-stack developer building web products from the ground up.**
+Clean backend code, lively user-focused interfaces. Based in Morocco.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-younesouba.spotyflex.com-C6FF3D?style=for-the-badge&logo=googlechrome&logoColor=black)](https://younesouba.spotyflex.com)
+[![CV](https://img.shields.io/badge/Download-CV_(EN)-111111?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://younesouba.spotyflex.com/assets/cv-2026-12/younes-ouba-cv-en.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/younes-ouba-4560292a9/)
+[![Email](https://img.shields.io/badge/Email-oubayounesouba%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:oubayounesouba@gmail.com)
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Joomla](https://img.shields.io/badge/joomla-%235091CD.svg?style=for-the-badge&logo=joomla&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Strapi](https://img.shields.io/badge/strapi-%232E7EEA.svg?style=for-the-badge&logo=strapi&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Babel](https://img.shields.io/badge/Babel-F9DC3e?style=for-the-badge&logo=babel&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=firefox&logoColor=#FF7139) ![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white) ![SonarQube](https://img.shields.io/badge/SonarQube-black?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
-
-
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=YounesOuba&theme=neon&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=YounesOuba&theme=neon&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YounesOuba&theme=neon&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=YounesOuba&theme=neon&no-frame=false&no-bg=false&margin-w=4)
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
-
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=YounesOuba&limit=5&theme=neon&combine_all_yearly_contributions=true)
-
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=YounesOuba&icon=5&color=0)](https://visitcount.itsvg.in)
 
-<!-- Created with ❤️ by Younes -->
+## 👋 About
+
+I'm a full-stack developer from Morocco. I trained at **OFPPT** (Full-Stack Web Development diploma, Errachidia, 2025) and **JobInTech** (Web & Mobile Development, Meknès, 2026), then worked as a **Backend Developer Intern at The Dev Maroc** (Jan–Jun 2026) on the RiLyPark and RiLyQueue projects.
+
+I'm looking for my first clients and my first full-time role, and I'm happy to talk about freelance work, collaborations, or anything tech-related.
+
+- 🔭 Currently building **YOUNARES**, a brand for dev tools, templates and practical resources
+- 🌱 Deepening **Next.js**, **TypeScript** and **Laravel** API design
+- 🤝 Open to freelance projects, internships and open-source collaboration
+- 💬 Ask me about React front-ends, Laravel/Node REST APIs, or database design
+
+---
+
+## 🧠 Tech Stack
+
+<div align="center">
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+**Databases & Cloud**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Tools**
+
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **CompileFox** | Learn to code by fixing real bugs: 102 in-browser challenges, 20 broken projects to repair, XP and a shareable passport | React, TypeScript, Vite, Tailwind, Supabase | [Live](https://codelearningplatform.vercel.app) |
+| **SpotyFlex** | A magazine-style fitness blog with editorial typography, categories and a newsletter | Next.js, Tailwind, PHP, MySQL, Joomla | [Live](https://www.spotyflex.com) · [Code](https://github.com/YounesOuba/spotyflex) |
+| **Big Market Boumia** | Multilingual e-commerce for a real Moroccan business: filterable catalogue, wishlist, auth and admin dashboard | React, TypeScript, Vite, Laravel, MySQL | Private client work |
+| **AccouNext** | Accounting software for Moroccan SMEs, CGNC-compliant: entries, treasury, invoicing, tax-declaration automation, role-based access | React, PHP REST API, MySQL, Tailwind | [Code](https://github.com/bumpex/accounext) |
+| **Parc Informatique** | IT asset management with CRUD, role-based access and maintenance scheduling | HTML, CSS, PHP, MySQL, JavaScript | [Code](https://github.com/YounesOuba/ParcInformatique) |
+| **Nakhla** | Arabic RTL landing-page template inspired by Moroccan zellige, with one-click English switch | React, TypeScript, Vite, Tailwind | [Live](https://nakhla-rtl-demo-q6.vercel.app/) |
+| **AFTERIMAGE** | Editorial portfolio template for creative developers, six case-study pages | React, TypeScript, Vite | [Live](https://afterimage-amber.vercel.app/) |
+| **Amane Care** | Arabic RTL luxury storefront with WhatsApp ordering | Web | — |
+| **GB → MB Converter** | Small, focused utility app | JavaScript | [Live](https://gbtombconverter.vercel.app/) · [Code](https://github.com/YounesOuba/gbtombconverter) |
+
+---
+
+## 🏢 Experience & Education
+
+**Backend Developer Intern** · *The Dev Maroc* · Jan – Jun 2026
+Joined the backend team of a development group and contributed to the backend of **RiLyPark** and **RiLyQueue**, helping the work through to completion with the project's other teams.
+
+**Training & Diplomas**
+- 🎓 **Certificate in Web & Mobile Development** · JobInTech, Meknès · 2026
+- 🎓 **Full-Stack Web Development Diploma (ISTA, OFPPT)** · Errachidia · 2025
+- 🎓 **Baccalauréat, Physics & Chemistry** · Abdelmoumen High School, Tounfite · 2023
+
+---
+
+## 🌍 Languages
+
+![Tamazight](https://img.shields.io/badge/Tamazight-Native-2E7D32?style=flat-square)
+![Arabic](https://img.shields.io/badge/Arabic-Native-2E7D32?style=flat-square)
+![English](https://img.shields.io/badge/English-Advanced-1565C0?style=flat-square)
+![French](https://img.shields.io/badge/French-Advanced-1565C0?style=flat-square)
+![German](https://img.shields.io/badge/German-Beginner-6A1B9A?style=flat-square)
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img height="180" alt="Younes's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=YounesOuba&show_icons=true&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=C6FF3D&icon_color=C6FF3D&text_color=FFFFFF&include_all_commits=true" />
+<img height="180" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YounesOuba&layout=compact&theme=dark&hide_border=true&bg_color=0D0D0D&title_color=C6FF3D&text_color=FFFFFF" />
+
+<img alt="GitHub streak" src="https://github-readme-streak-stats.herokuapp.com/?user=YounesOuba&theme=dark&hide_border=true&background=0D0D0D&ring=C6FF3D&fire=C6FF3D&currStreakLabel=C6FF3D" />
+
+</div>
+
+---
+
+## 📫 Let's work together
+
+I reply within 48 hours.
+
+[![Portfolio](https://img.shields.io/badge/Visit-My_Portfolio-C6FF3D?style=flat-square&logo=googlechrome&logoColor=black)](https://younesouba.spotyflex.com)
+[![Email](https://img.shields.io/badge/Email-Me-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:oubayounesouba@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/younes-ouba-4560292a9/)
+
+<div align="center">
+
+<sub>Designed and built in Morocco · © 2026 Younes Ouba</sub>
+
+</div>
